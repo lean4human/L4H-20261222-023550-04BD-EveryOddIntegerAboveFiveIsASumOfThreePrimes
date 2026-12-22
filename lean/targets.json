@@ -9,5 +9,33 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-023550-04BD-EveryOddIntegerAboveFiveIsASumOfThreePrimes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c6b53156294f13e0dc726101525829f5b11d12709d05b833669878feccf64827",
+      "source": {
+        "revision": "b4cd56bd9bf7e95d1ac10a6d37d27de0d09ac467",
+        "path": "README.md",
+        "sha256": "68a66379ed3f0d3a3304d95658f5ed185992b9b83a6d276a1f6f517ca9a8bf08",
+        "authors": [
+          "Harald Andrés Helfgott"
+        ],
+        "locator": "MathOverflow question 250504, third revision, first paragraph, first sentence",
+        "prior_credit": "Harald Andrés Helfgott proved the ternary Goldbach conjecture. Bernardo Recamán Santos cites this result in his introduction."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every odd integer $n>5$ is the sum of three primes, which need not be distinct.",
+          "title": "The ternary Goldbach theorem",
+          "value": "This is the prime-sum result cited at the start of the question. The subsequent problem also allows a palindromic summand and asks for just two terms."
+        },
+        "zh": {
+          "statement": "每个大于五的奇整数 $n$ 都能写成三个素数之和，允许素数重复。",
+          "title": "三元哥德巴赫定理",
+          "value": "这是原帖开头引用的三素数定理。后面的主问要求只用两个加数，其中一个为回文数。"
+        }
+      }
+    }
+  }
 }
