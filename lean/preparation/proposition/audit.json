@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first admitted input is seven, represented by two plus two plus three. The strict cutoff excludes five.",
+      "clause": "odd",
+      "conclusion": "The three witnesses are each prime and their sum equals the given integer. No pairwise inequality occurs.",
+      "definitions": "Nat.Prime expresses positive primality. Odd is ordinary integer parity, expressed on the allowed positive naturals in Lean.",
+      "dependencies": "Mathlib supplies Nat.Prime and Odd. The formal proposition contains no computational cutoff or assumptions from the earlier palindrome theorem.",
+      "hypotheses": "Oddness and strict inequality above five are both required. There is no distinctness requirement on the three witness primes.",
+      "nonvacuity": "The first admitted odd integer can be written as two plus two plus three. It exercises the permission to repeat prime summands.",
+      "quantifiers": "Every natural number above five with odd parity is an input. Three natural-number primes are existentially quantified.",
+      "scope_and_credit": "The theorem is due to Helfgott. The assigned MathOverflow revision cites that result as motivation for the separate mixed-sum question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first admitted input is seven, represented by two plus two plus three. The strict cutoff excludes five.",
+      "clause": "primes",
+      "conclusion": "The three witnesses are each prime and their sum equals the given integer. No pairwise inequality occurs.",
+      "definitions": "Nat.Prime expresses positive primality. Odd is ordinary integer parity, expressed on the allowed positive naturals in Lean.",
+      "dependencies": "Mathlib supplies Nat.Prime and Odd. The formal proposition contains no computational cutoff or assumptions from the earlier palindrome theorem.",
+      "hypotheses": "Oddness and strict inequality above five are both required. There is no distinctness requirement on the three witness primes.",
+      "nonvacuity": "The first admitted odd integer can be written as two plus two plus three. It exercises the permission to repeat prime summands.",
+      "quantifiers": "Every natural number above five with odd parity is an input. Three natural-number primes are existentially quantified.",
+      "scope_and_credit": "The theorem is due to Helfgott. The assigned MathOverflow revision cites that result as motivation for the separate mixed-sum question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first admitted input is seven, represented by two plus two plus three. The strict cutoff excludes five.",
+      "clause": "sum",
+      "conclusion": "The three witnesses are each prime and their sum equals the given integer. No pairwise inequality occurs.",
+      "definitions": "Nat.Prime expresses positive primality. Odd is ordinary integer parity, expressed on the allowed positive naturals in Lean.",
+      "dependencies": "Mathlib supplies Nat.Prime and Odd. The formal proposition contains no computational cutoff or assumptions from the earlier palindrome theorem.",
+      "hypotheses": "Oddness and strict inequality above five are both required. There is no distinctness requirement on the three witness primes.",
+      "nonvacuity": "The first admitted odd integer can be written as two plus two plus three. It exercises the permission to repeat prime summands.",
+      "quantifiers": "Every natural number above five with odd parity is an input. Three natural-number primes are existentially quantified.",
+      "scope_and_credit": "The theorem is due to Helfgott. The assigned MathOverflow revision cites that result as motivation for the separate mixed-sum question.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "cbfab3a6cc21a5aab8df7bd4fc024409bd67188e9f28ced0bf62aedbec9716ef",
+  "repository": "lean4human/L4H-20261222-023550-04BD-EveryOddIntegerAboveFiveIsASumOfThreePrimes",
+  "reviewer_operation": "site-review-DTD46cQj7RRWZMZuv-EnkDyPaevnqX4ZbA6qqBVtu8o",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Every natural number above five with odd parity is an input. Three natural-number primes are existentially quantified. Oddness and strict inequality above five are both required. There is no distinctness requirement on the three witness primes. The three witnesses are each prime and their sum equals the given integer. No pairwise inequality occurs. The theorem is due to Helfgott. The assigned MathOverflow revision cites that result as motivation for the separate mixed-sum question.",
+  "source_digest": "68a66379ed3f0d3a3304d95658f5ed185992b9b83a6d276a1f6f517ca9a8bf08",
+  "target_id": "proposition"
+}

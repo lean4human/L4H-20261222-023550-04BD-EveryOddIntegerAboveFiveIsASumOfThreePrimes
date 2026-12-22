@@ -1,0 +1,87 @@
+{
+  "clauses": [
+    {
+      "excerpt": "any odd number greater than 5",
+      "id": "odd",
+      "lean_fragment": "∀ n : ℕ, Odd n → 5 < n →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "three primes",
+      "id": "primes",
+      "lean_fragment": "p.Prime ∧ q.Prime ∧ r.Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "the sum of three primes",
+      "id": "sum",
+      "lean_fragment": "n = p + q + r",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-b4cd56bd9bf7e95d1ac10a6d37d27de0d09ac467",
+  "reading": {
+    "en": {
+      "contribution": "This is the prime-sum result cited at the start of the question. The subsequent problem also allows a palindromic summand and asks for just two terms.",
+      "credit": "Harald Andrés Helfgott proved the ternary Goldbach conjecture. Bernardo Recamán Santos cites this result in his introduction.",
+      "motivation": "How many prime summands suffice to represent all odd integers beyond the first few cases?",
+      "statement": "Every odd integer $n>5$ is the sum of three primes, which need not be distinct.",
+      "title": "The ternary Goldbach theorem"
+    },
+    "zh": {
+      "contribution": "这是原帖开头引用的三素数定理。后面的主问要求只用两个加数，其中一个为回文数。",
+      "credit": "Harald Andrés Helfgott 证明了三元哥德巴赫猜想。Bernardo Recamán Santos 在原帖开头引用了这个结果。",
+      "motivation": "除去最小的几个奇数，多少个素数相加就能表示其余每个正奇数？",
+      "statement": "每个大于五的奇整数 $n$ 都能写成三个素数之和，允许素数重复。",
+      "title": "三元哥德巴赫定理"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-023550-04BD-EveryOddIntegerAboveFiveIsASumOfThreePrimes",
+  "review_scope": {
+    "boundary_cases": "Five is excluded. Seven is included, and repetition is allowed.",
+    "correspondence": {
+      "conclusion": "This is the prime-sum result cited at the start of the question. The subsequent problem also allows a palindromic summand and asks for just two terms.",
+      "correspondence": "The natural inputs satisfying the two hypotheses are exactly the odd integers in the specified range. Each witness must be prime and no pairwise inequality is imposed.",
+      "definitions": "The three summands are positive primes. The integer $n$ must be odd and strictly greater than five.",
+      "hypotheses": "All odd integers strictly greater than five, with three prime summands.",
+      "reviewer": "site-review-DTD46cQj7RRWZMZuv-EnkDyPaevnqX4ZbA6qqBVtu8o",
+      "scope": "Five is excluded. Seven is included, and repetition is allowed.",
+      "source_statement": "Every odd integer $n>5$ is the sum of three primes, which need not be distinct."
+    },
+    "dependencies": "Natural prime numbers, oddness, order and addition.",
+    "domains": "All odd integers strictly greater than five, with three prime summands.",
+    "nonvacuity": "Seven is odd, exceeds five and equals two plus two plus three.",
+    "preparer": "site-publication-b4cd56bd9bf7e95d1ac10a6d37d27de0d09ac467",
+    "reviewer": "site-review-DTD46cQj7RRWZMZuv-EnkDyPaevnqX4ZbA6qqBVtu8o",
+    "source_sha256": "68a66379ed3f0d3a3304d95658f5ed185992b9b83a6d276a1f6f517ca9a8bf08",
+    "target_digest": "c6b53156294f13e0dc726101525829f5b11d12709d05b833669878feccf64827"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Harald Andrés Helfgott"
+    ],
+    "locator": "MathOverflow question 250504, third revision, first paragraph, first sentence",
+    "path": "README.md",
+    "prior_credit": "Harald Andrés Helfgott proved the ternary Goldbach conjecture. Bernardo Recamán Santos cites this result in his introduction.",
+    "revision": "b4cd56bd9bf7e95d1ac10a6d37d27de0d09ac467",
+    "sha256": "68a66379ed3f0d3a3304d95658f5ed185992b9b83a6d276a1f6f517ca9a8bf08"
+  },
+  "source_digest": "68a66379ed3f0d3a3304d95658f5ed185992b9b83a6d276a1f6f517ca9a8bf08",
+  "sources": {
+    "README.md": {
+      "sha256": "68a66379ed3f0d3a3304d95658f5ed185992b9b83a6d276a1f6f517ca9a8bf08"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Basic\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, Odd n → 5 < n →\n    ∃ p q r : ℕ, p.Prime ∧ q.Prime ∧ r.Prime ∧ n = p + q + r\n",
+    "state": "preparing",
+    "target_digest": "c6b53156294f13e0dc726101525829f5b11d12709d05b833669878feccf64827"
+  },
+  "target_id": "proposition"
+}
